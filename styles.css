@@ -1,12 +1,12 @@
 :root {
-  --bg: #030406;
-  --panel: #0a0d12;
-  --card: #10141d;
-  --text: #eaf0fb;
-  --muted: #a8b3c8;
-  --blue: #00d4ff;
-  --purple: #7a00ff;
-  --border: #1f2838;
+  --bg: #ffffff;
+  --panel: #f9fafb;
+  --card: #ffffff;
+  --text: #101828;
+  --muted: #475467;
+  --blue: #0066cc;
+  --purple: #6b21a8;
+  --border: #e5e7eb;
 }
 
 * {
@@ -14,16 +14,13 @@
 }
 
 html {
-  background: #01030a;
+  background: #ffffff;
 }
 
 body {
   margin: 0;
   min-height: 100%;
-  background:
-    radial-gradient(circle at 20% 20%, rgba(18, 214, 197, 0.06), transparent 32%),
-    radial-gradient(circle at 80% 25%, rgba(18, 119, 255, 0.08), transparent 38%),
-    linear-gradient(165deg, #020614 0%, #041125 45%, #01030a 100%);
+  background: #ffffff;
   color: var(--text);
   font-family: "Montserrat", sans-serif;
 }
@@ -49,12 +46,10 @@ h3,
   min-height: 92vh;
   position: relative;
   overflow: hidden;
-  background:
-    radial-gradient(circle at 20% 20%, rgba(18, 214, 197, 0.08), transparent 30%),
-    radial-gradient(circle at 80% 30%, rgba(18, 119, 255, 0.1), transparent 35%),
-    linear-gradient(160deg, #020614, #041125 55%, #01030a);
+  background: #ffffff;
 }
 
+/* All animated background elements are hidden */
 .hero-scene,
 .scene-grid,
 .scene-orb,
@@ -63,6 +58,7 @@ h3,
 .dna-strand,
 .dna-glow,
 .scene-vignette {
+  display: none;
   position: absolute;
   inset: 0;
   pointer-events: none;
@@ -366,7 +362,7 @@ h3,
 
 .nav-spread .nav-link-item {
   font-family: "Montserrat", sans-serif;
-  color: #d5deea;
+  color: #374151;
   text-decoration: none;
   font-size: clamp(0.62rem, 1.05vw, 0.88rem);
   font-weight: 600;
@@ -389,7 +385,7 @@ h3,
 }
 
 .nav-brand .logo {
-  color: #eaf0fb;
+  color: #101828;
   font-size: clamp(0.72rem, 1.35vw, 1.2rem);
   letter-spacing: 0.06em;
 }
@@ -404,7 +400,7 @@ h3,
 }
 
 .top-links a {
-  color: #d5deea;
+  color: #374151;
   text-decoration: none;
   padding: 0.25rem 0.1rem;
 }
@@ -430,7 +426,7 @@ h3,
   height: 124px;
   border-radius: 0;
   object-fit: contain;
-  mix-blend-mode: screen;
+  mix-blend-mode: normal;
 }
 
 .nav-spread .logo-image {
@@ -449,7 +445,7 @@ h3,
   width: 64px;
   height: 64px;
   border-radius: 999px;
-  box-shadow: 0 0 22px rgba(0, 212, 255, 0.28);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
 }
 
 .logo {
@@ -458,16 +454,17 @@ h3,
 }
 
 .cart-link {
-  border: 1px solid #2f4664;
+  border: 1px solid #d1d5db;
   font-family: inherit;
   font-size: 0.95rem;
   text-decoration: none;
-  color: #dff3ff;
+  color: #101828;
   padding: 0.5rem 0.75rem;
   border-radius: 999px;
   font-weight: 700;
-  background: rgba(11, 18, 35, 0.8);
+  background: #ffffff;
   cursor: pointer;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
 }
 
 .cart-count {
@@ -477,7 +474,7 @@ h3,
   height: 20px;
   border-radius: 999px;
   background: linear-gradient(90deg, var(--blue), var(--purple));
-  color: #000;
+  color: #fff;
   font-size: 0.75rem;
   margin-left: 0.35rem;
 }
@@ -498,12 +495,14 @@ h3,
 h1 {
   font-size: clamp(2rem, 6vw, 5rem);
   margin: 0.4rem 0 1rem;
+  color: #101828;
 }
 
 .hero-lead {
   font-size: 1.35rem;
   font-weight: 700;
   margin-bottom: 0.8rem;
+  color: #101828;
 }
 
 .hero-sub,
@@ -538,19 +537,20 @@ h1 {
 }
 
 .btn-secondary {
-  background: #141414;
-  border-color: #2a2a2a;
-  color: #fff;
+  background: #f3f4f6;
+  border-color: #d1d5db;
+  color: #101828;
 }
 
 .btn-outline {
   background: transparent;
-  border-color: #314766;
-  color: #fff;
+  border-color: #0066cc;
+  color: #0066cc;
 }
 
 .btn:hover {
   transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
 }
 
 .section-head {
@@ -567,7 +567,8 @@ h1 {
   border-radius: 0;
   padding: 2rem clamp(1rem, 3vw, 2.5rem);
   margin-top: -2.5rem;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+  border-top: 1px solid #e5e7eb;
 }
 
 #catalog .section-head p {
@@ -592,8 +593,8 @@ h1 {
 
 .product-card:hover {
   transform: scale(1.05);
-  border-color: rgba(0, 212, 255, 0.5);
-  box-shadow: 0 0 24px rgba(122, 0, 255, 0.2);
+  border-color: #d1d5db;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
 }
 
 .product-media {
@@ -653,16 +654,16 @@ h1 {
 .product-meta h3 {
   margin: 0 0 0.5rem;
   font-size: 1rem;
-  color: #ffffff;
+  color: #101828;
 }
 
 .product-cat {
-  color: #dbeafe;
+  color: #475467;
   font-size: 0.85rem;
 }
 
 .product-price {
-  color: #ffffff;
+  color: #101828;
   font-weight: 700;
   margin-top: 0.45rem;
 }
@@ -670,7 +671,7 @@ h1 {
 .product-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.86), rgba(0, 0, 0, 0.2));
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.1));
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -691,8 +692,8 @@ h1 {
 }
 
 .save-card {
-  background: #0f0f0f;
-  border: 1px solid #1f2d42;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
   border-radius: 16px;
   padding: 1rem;
 }
@@ -712,11 +713,12 @@ h1 {
 }
 
 .trust-grid > div {
-  background: #0f0f0f;
-  border: 1px solid #1e1e1e;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
   border-radius: 12px;
   padding: 1rem;
   text-align: center;
+  color: #101828;
 }
 
 .cta {
@@ -724,18 +726,19 @@ h1 {
 }
 
 .footer {
-  border-top: 1px solid #1a1a1a;
+  border-top: 1px solid #e5e7eb;
   padding: 1.5rem 0;
-  color: #99a2b3;
+  color: #6b7280;
   font-size: 0.92rem;
-  background: #050505;
+  background: #f9fafb;
 }
 
+/* ── Age Gate ── */
 .gate-overlay {
   position: fixed;
   inset: 0;
   z-index: 1000;
-  background: rgba(15, 23, 42, 0.72);
+  background: rgba(15, 23, 42, 0.65);
   display: grid;
   place-items: center;
   padding: 1rem;
@@ -744,29 +747,53 @@ h1 {
 .gate-card {
   width: min(680px, 95vw);
   background: #ffffff;
-  border: 1px solid #cbd5e1;
-  border-radius: 16px;
-  padding: 1.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
 }
 
 .gate-kicker {
   text-transform: uppercase;
-  letter-spacing: 0.07em;
-  color: var(--blue);
-  margin-bottom: 0.3rem;
+  letter-spacing: 0.1em;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
   font-weight: 700;
+  font-size: 0.78rem;
+  font-family: "Montserrat", sans-serif;
+}
+
+.gate-card h2 {
+  font-size: clamp(1.3rem, 3vw, 1.9rem);
+  color: #101828;
+  margin: 0 0 0.6rem;
+}
+
+.gate-card > p {
+  color: #374151;
+  margin-bottom: 0.75rem;
+  font-size: 0.97rem;
 }
 
 .gate-card ul {
-  color: var(--muted);
+  color: #374151;
+  padding-left: 1.4rem;
+  margin: 0 0 1.5rem;
+  line-height: 1.9;
+  font-size: 0.95rem;
+}
+
+.gate-card ul li {
+  margin-bottom: 0.2rem;
 }
 
 .gate-actions {
   display: flex;
-  gap: 0.7rem;
+  gap: 0.75rem;
   flex-wrap: wrap;
 }
 
+/* ── Quick View Dialog ── */
 .quick-view {
   width: min(560px, 95vw);
   border-radius: 14px;
@@ -841,13 +868,11 @@ h1 {
   cursor: pointer;
 }
 
+/* ── Cart Page ── */
 .cart-page {
   position: relative;
   min-height: 100vh;
-  background:
-    radial-gradient(circle at 20% 20%, rgba(18, 214, 197, 0.08), transparent 30%),
-    radial-gradient(circle at 80% 30%, rgba(18, 119, 255, 0.1), transparent 35%),
-    linear-gradient(160deg, #020614, #041125 55%, #01030a);
+  background: #ffffff;
   color: var(--text);
 }
 
@@ -874,8 +899,7 @@ h1 {
 }
 
 .cart-main h1 {
-  color: #eaf0fb;
-  text-shadow: 0 1px 24px rgba(0, 0, 0, 0.45);
+  color: #101828;
 }
 
 .cart-panel h2 {
@@ -889,12 +913,11 @@ h1 {
 }
 
 .cart-panel {
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  background: rgba(255, 255, 255, 0.92);
-  backdrop-filter: blur(12px);
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
   border-radius: 14px;
   padding: 1rem;
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
 }
 
 .cart-panel h2:first-of-type {
@@ -1062,14 +1085,15 @@ h1 {
   padding-top: 0.8rem;
 }
 
+/* ── Cart Drawer ── */
 .cart-drawer {
   position: fixed;
   top: 0;
   right: 0;
   height: 100vh;
   width: min(520px, 94vw);
-  background: #0b0b10;
-  border-left: 1px solid #21283a;
+  background: #ffffff;
+  border-left: 1px solid #e5e7eb;
   z-index: 1200;
   padding: 1rem;
   transform: translateX(102%);
@@ -1099,19 +1123,19 @@ h1 {
   grid-template-columns: 1fr auto auto;
   gap: 0.55rem;
   align-items: center;
-  border-bottom: 1px solid #1a1f2e;
+  border-bottom: 1px solid #e5e7eb;
   padding: 0.75rem 0;
 }
 
 .drawer-footer {
-  border-top: 1px solid #1a1f2e;
+  border-top: 1px solid #e5e7eb;
   padding-top: 0.8rem;
 }
 
 .drawer-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.55);
+  background: rgba(0, 0, 0, 0.45);
   z-index: 1100;
 }
 
